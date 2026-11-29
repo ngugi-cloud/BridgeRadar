@@ -2,6 +2,7 @@ company_a,company_b,ratio,reason
 3E,,,sector uncertain: confirm or add override
 4POS AG,,,sector uncertain: confirm or add override
 4Psnl,,,sector uncertain: confirm or add override
+AbbVie,,,sector uncertain: confirm or add override
 Abnormal,,,sector uncertain: confirm or add override
 Access Destination Services,,,sector uncertain: confirm or add override
 Accountsiq,,,sector uncertain: confirm or add override
@@ -70,6 +71,7 @@ Auterion,,,sector uncertain: confirm or add override
 autoscout24,,,sector uncertain: confirm or add override
 Avenue Healthcare,,,sector uncertain: confirm or add override
 AWeber,,,sector uncertain: confirm or add override
+Axelera AI,,,sector uncertain: confirm or add override
 Axon,,,sector uncertain: confirm or add override
 B2spin,,,sector uncertain: confirm or add override
 Backmarket,,,sector uncertain: confirm or add override
@@ -126,6 +128,7 @@ Catonetworks,,,sector uncertain: confirm or add override
 CBRE Global Workplace Solutions,,,sector uncertain: confirm or add override
 cbs Corporate Business Solutions GmbH,,,sector uncertain: confirm or add override
 CCS Connects,,,sector uncertain: confirm or add override
+celebrate company GmbH,,,sector uncertain: confirm or add override
 Cellulant,,,sector uncertain: confirm or add override
 celonis,,,sector uncertain: confirm or add override
 Centraal Bureau voor de Statistiek,,,sector uncertain: confirm or add override
@@ -142,6 +145,7 @@ cigus GmbH,,,sector uncertain: confirm or add override
 Claims,,,sector uncertain: confirm or add override
 ClaimSorted,,,sector uncertain: confirm or add override
 Claudius Wurth Agrarberatung,,,sector uncertain: confirm or add override
+Clearer,,,sector uncertain: confirm or add override
 Clera,,,sector uncertain: confirm or add override
 Clickup,,,sector uncertain: confirm or add override
 Clinchoice,,,sector uncertain: confirm or add override
@@ -241,9 +245,11 @@ EuroEyes Deutschland Holding GmbH & Co. KG,,,sector uncertain: confirm or add ov
 Eva Travel,,,sector uncertain: confirm or add override
 Everbridge,,,sector uncertain: confirm or add override
 Everpure,,,sector uncertain: confirm or add override
+EVERSANA,,,sector uncertain: confirm or add override
 Everway,,,sector uncertain: confirm or add override
 Evolve Digital GmbH,,,sector uncertain: confirm or add override
 Exeon Analytics,,,sector uncertain: confirm or add override
+Experian,,,sector uncertain: confirm or add override
 Extend Your Team,,,sector uncertain: confirm or add override
 ExtraHop,,,sector uncertain: confirm or add override
 Faculty,,,sector uncertain: confirm or add override
@@ -281,6 +287,7 @@ GLOBAL FINANZ AG,,,sector uncertain: confirm or add override
 Global Survivors Fund,,,sector uncertain: confirm or add override
 Globalist GmbH,,,sector uncertain: confirm or add override
 Globalizationpartners,,,sector uncertain: confirm or add override
+Go For Climate e.V.,,,sector uncertain: confirm or add override
 Godaddy,,,sector uncertain: confirm or add override
 Goegmbh,,,sector uncertain: confirm or add override
 Goldmantax,,,sector uncertain: confirm or add override
@@ -459,6 +466,7 @@ Neurawork GmbH & Co. KG,,,sector uncertain: confirm or add override
 Nevoya,,,sector uncertain: confirm or add override
 Nexgencloud,,,sector uncertain: confirm or add override
 nice,,,sector uncertain: confirm or add override
+NielsenIQ,,,sector uncertain: confirm or add override
 NIKI Digital Engineering,,,sector uncertain: confirm or add override
 Ninjaone,,,sector uncertain: confirm or add override
 Nlighten,,,sector uncertain: confirm or add override
@@ -533,6 +541,7 @@ Quantexa,,,sector uncertain: confirm or add override
 Quantum-Systems GmbH,,,sector uncertain: confirm or add override
 Quartermaster,,,sector uncertain: confirm or add override
 Quast Ventures,,,sector uncertain: confirm or add override
+QuBit Consulting & Solutions AG,,,sector uncertain: confirm or add override
 QuickMail,,,sector uncertain: confirm or add override
 Quince,,,sector uncertain: confirm or add override
 Rain,,,sector uncertain: confirm or add override
@@ -579,6 +588,7 @@ Samsung SDS Europe Ltd. German Branch (Logistics Division),,,sector uncertain: c
 Sanctuary Computer,,,sector uncertain: confirm or add override
 Sanity,,,sector uncertain: confirm or add override
 Sanna Lindström GmbH,,,sector uncertain: confirm or add override
+Sardine,,,sector uncertain: confirm or add override
 Sarova Hotels and Resorts,,,sector uncertain: confirm or add override
 Save the Children Kenya,,,sector uncertain: confirm or add override
 Saviynt,,,sector uncertain: confirm or add override
@@ -593,6 +603,7 @@ Secure Code Warrior,,,sector uncertain: confirm or add override
 Self Bill Pro,,,sector uncertain: confirm or add override
 Sendy,,,sector uncertain: confirm or add override
 Sentinellabs,,,sector uncertain: confirm or add override
+SGS,,,sector uncertain: confirm or add override
 Shapr3D,,,sector uncertain: confirm or add override
 Shopfully,,,sector uncertain: confirm or add override
 shopware AG,,,sector uncertain: confirm or add override
@@ -653,6 +664,7 @@ Testlio,,,sector uncertain: confirm or add override
 Tether Operations Limited,,,sector uncertain: confirm or add override
 Thatchers Cider,,,sector uncertain: confirm or add override
 The AI Whistleblower Initiative,,,sector uncertain: confirm or add override
+The Global Talent Co.,,,sector uncertain: confirm or add override
 The Trainee Company,,,sector uncertain: confirm or add override
 Thehutgroup,,,sector uncertain: confirm or add override
 thequalitygroupgmbh1,,,sector uncertain: confirm or add override
@@ -702,6 +714,7 @@ VDK Groep B.V.,,,sector uncertain: confirm or add override
 veeamsoftware,,,sector uncertain: confirm or add override
 Veeva Systems,,,sector uncertain: confirm or add override
 Vendavo,,,sector uncertain: confirm or add override
+Version 1,,,sector uncertain: confirm or add override
 VIA HealthTech,,,sector uncertain: confirm or add override
 Vinteden,,,sector uncertain: confirm or add override
 Viralnation,,,sector uncertain: confirm or add override
@@ -711,6 +724,7 @@ Voize,,,sector uncertain: confirm or add override
 VOLCOM,,,sector uncertain: confirm or add override
 VOLENTUM Deutschland GmbH,,,sector uncertain: confirm or add override
 Voltus,,,sector uncertain: confirm or add override
+Vultr,,,sector uncertain: confirm or add override
 Vytalize Health,,,sector uncertain: confirm or add override
 væridion,,,sector uncertain: confirm or add override
 wabcon,,,sector uncertain: confirm or add override
@@ -740,17 +754,11 @@ Yuno,,,sector uncertain: confirm or add override
 Zefir,,,sector uncertain: confirm or add override
 zscaler,,,sector uncertain: confirm or add override
 ÅURA,,,sector uncertain: confirm or add override
-Go For Climate e.V.,,,sector uncertain: confirm or add override
-celebrate company GmbH,,,sector uncertain: confirm or add override
-Clearer,,,sector uncertain: confirm or add override
-QuBit Consulting & Solutions AG,,,sector uncertain: confirm or add override
-Axelera AI,,,sector uncertain: confirm or add override
-AbbVie,,,sector uncertain: confirm or add override
-EVERSANA,,,sector uncertain: confirm or add override
-SGS,,,sector uncertain: confirm or add override
-NielsenIQ,,,sector uncertain: confirm or add override
-Version 1,,,sector uncertain: confirm or add override
-Experian,,,sector uncertain: confirm or add override
-Vultr,,,sector uncertain: confirm or add override
-Sardine,,,sector uncertain: confirm or add override
-The Global Talent Co.,,,sector uncertain: confirm or add override
+Aquablu B.V,,,sector uncertain: confirm or add override
+RevenueCat,,,sector uncertain: confirm or add override
+Convertros,,,sector uncertain: confirm or add override
+Veremark,,,sector uncertain: confirm or add override
+Intuitive,,,sector uncertain: confirm or add override
+The Nielsen Company,,,sector uncertain: confirm or add override
+Gerresheimer,,,sector uncertain: confirm or add override
+Truelogic Software,,,sector uncertain: confirm or add override
