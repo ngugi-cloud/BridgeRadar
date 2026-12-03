@@ -3698,3 +3698,115 @@ date,change_type,entity_type,entity_id,company,summary,source_url
 2026-12-01,new_company,company,c_08d8996757,M3USA,new in healthcare,https://remoteOK.com/remote-jobs/remote-vice-president-technology-and-product-remote-m3usa-1138359
 2026-12-01,new_company,company,c_4e6a51f245,Turner & Townsend,new in construction,https://remoteOK.com/remote-jobs/remote-architectural-design-coordinator-ev-construction-turner-townsend-1138357
 2026-12-01,new_signal,signal,4154e65c0add,Yousend,expansion_announced (High),https://techcabal.com/2026/12/01/yousend-launches-in-kenya-partners-flex/
+2026-12-03,new_job,job,65960a8eff4b,autoscout24,Expert Data Analyst (m/f/d) (Remote worldwide),https://www.arbeitnow.com/jobs/companies/autoscout24/expert-data-analyst-119350
+2026-12-03,new_job,job,2c1168f9b1a1,Powerprozesse,🇩🇪 Systemadministrator (m/w/d) – 100% Remote – Deutsch fließend (Worms),https://www.arbeitnow.com/jobs/companies/powerprozesse/systemadministrator-100-remote-deutsch-fliessend-worms-450824
+2026-12-03,new_job,job,c4d9fccb7711,Powerprozesse,🇩🇪 Fachinformatiker für Systemintegration / Systemadministration (m/w/d) – 100% Remote (Worms),https://www.arbeitnow.com/jobs/companies/powerprozesse/fachinformatiker-fur-systemintegration-systemadministration-100-remote-worms-278003
+2026-12-03,new_job,job,330571d56c0f,Powerprozesse,🇩🇪 IT-Systemadministrator (m/w/d) – 100% Remote (Worms),https://www.arbeitnow.com/jobs/companies/powerprozesse/it-systemadministrator-100-remote-worms-127668
+2026-12-03,new_job,job,c2ba382d9865,capco,(Senior) Consultant* - SEPA-Payments (Remote worldwide),https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-sepa-payments-257563
+2026-12-03,job_reopened,job,4ab3a13e02fd,capco,(Senior) Consultant* - Payments Transformation reappeared,https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-payments-transformation-69730
+2026-12-03,new_job,job,0795fa793e10,capco,(Senior) Consultant* – Operational & Cyber Resilience (Remote worldwide),https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-operational-cyber-resilience-53039
+2026-12-03,new_job,job,f6d5e1db81f0,capco,Managing Principal* – Insurance (m/w/d) (Remote worldwide),https://www.arbeitnow.com/jobs/companies/capco/managing-principal-insurance-320539
+2026-12-03,new_job,job,52275d0722a9,Artemis,Security Research Engineer (Remote),https://www.arbeitnow.com/jobs/companies/artemis/remote-security-research-engineer-17910
+2026-12-03,new_job,job,c5884858b8ee,Artemis,Detection Engineer (Remote),https://www.arbeitnow.com/jobs/companies/artemis/remote-detection-engineer-3698
+2026-12-03,new_job,job,26e7c5647f34,Artemis,Technology Alliances Manager (Remote),https://www.arbeitnow.com/jobs/companies/artemis/remote-technology-alliances-manager-123957
+2026-12-03,new_job,job,1f29baade797,Artemis,Senior Account Executive (Enterprise) (Remote),https://www.arbeitnow.com/jobs/companies/artemis/remote-senior-account-executive-enterprise-69563
+2026-12-03,job_reopened,job,d4b7a3a2327c,Kevin Kehr,"Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert) reappeared",https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-215214
+2026-12-03,new_job,job,d9ce40f006ca,shopware AG,Principal Platform Engineer (m/w/d) (Homeoffice),https://www.arbeitnow.com/jobs/companies/shopware-ag/remote-principal-platform-engineer-schoppingen-423886
+2026-12-03,new_job,job,809eb655751a,Pure Werte,Finanzberater (m/w/d) mit Branchenerfahrung (Heidelberg),https://www.arbeitnow.com/jobs/companies/pure-werte/finanzberater-mit-branchenerfahrung-heidelberg-216323
+2026-12-03,new_job,job,9b3d493c4897,constructorknowledg,Chief Marketing Officer (CMO) (Remote worldwide),https://www.arbeitnow.com/jobs/companies/constructorknowledg/chief-marketing-officer-cmo-356162
+2026-12-03,new_job,job,30c1cdc527e7,neo4j,Product Manager for Graph Intelligence Platform Security (Remote worldwide),https://www.arbeitnow.com/jobs/companies/neo4j/product-manager-for-graph-intelligence-platform-security-101122
+2026-12-03,new_job,job,8c7ce92ac17b,beyondtrust,Sr Software Engineer (Remote worldwide),https://www.arbeitnow.co.uk/jobs/companies/beyondtrust/sr-software-engineer-381336
+2026-12-03,new_job,job,f87b710b40ec,tide,Senior Sales Finance Specialist (Remote worldwide),https://www.arbeitnow.co.uk/jobs/companies/tide/senior-sales-finance-specialist-118686
+2026-12-03,new_job,job,fe5346244281,tide,Senior Asset Finance Specialist (Remote worldwide),https://www.arbeitnow.co.uk/jobs/companies/tide/senior-asset-finance-specialist-267721
+2026-12-03,new_job,job,919197960c62,tide,Principal Product Security Engineer (Remote worldwide),https://www.arbeitnow.co.uk/jobs/companies/tide/principal-product-security-engineer-119648
+2026-12-03,new_job,job,5589ef085169,tide,Principal Application Security Engineer (Remote worldwide),https://www.arbeitnow.co.uk/jobs/companies/tide/principal-application-security-engineer-238553
+2026-12-03,new_job,job,5dd6c8e26393,tide,Lead Product Manager (Remote worldwide),https://www.arbeitnow.co.uk/jobs/companies/tide/lead-product-manager-362613
+2026-12-03,new_job,job,0b97a74d5267,Tether Operations Limited,"Technical Product Manager, P2P Core (100% Remote) (Remote job)",https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/technical-product-manager-p2p-core-100-remote-united-kindom-312346
+2026-12-03,new_job,job,786baf222f93,capco,Lead Solution & Enterprise Architect - Insurance (Remote worldwide),https://www.arbeitnow.co.uk/jobs/companies/capco/lead-solution-enterprise-architect-insurance-145613
+2026-12-03,new_job,job,e898defcf848,RevenueCat,Site Reliability Engineer - SWE (EMEA),https://www.arbeitnow.co.uk/jobs/companies/revenuecat/site-reliability-engineer-swe-emea-68411
+2026-12-03,new_job,job,1a08af953a12,Fieldguide,"Director, Financial Audit, EMEA (Remote (UK))",https://www.arbeitnow.co.uk/jobs/companies/fieldguide/remote-director-financial-audit-emea-54692
+2026-12-03,new_job,job,384629d0edfa,Pmmalliance,Marketing Coordinator (Hybrid or Fully Remote),https://www.arbeitnow.co.uk/jobs/companies/pmmalliance/marketing-coordinator-dalston-409001
+2026-12-03,new_job,job,71f25a831e72,chargepoint,Lead Product Manager-Fleet Vertical (Europe) (Remote worldwide),https://www.arbeitnow.fr/jobs/companies/chargepoint/lead-product-manager-fleet-vertical-europe-114212
+2026-12-03,new_job,job,924911ae9215,REPSCO RECRUTEMENT,Ingénieur Commercial - Diabète H/F (Poste à distance),https://www.arbeitnow.fr/jobs/companies/repsco-recrutement/remote-ingenieur-commercial-diabete-h-f-paris-66747
+2026-12-03,new_job,job,39eae30a823b,REPSCO RECRUTEMENT,Responsable du développement des ventes H/F (Poste à distance),https://www.arbeitnow.fr/jobs/companies/repsco-recrutement/remote-responsable-du-developpement-des-ventes-h-f-strasbourg-18200
+2026-12-03,new_job,job,a629723566c0,REPSCO RECRUTEMENT,Attaché à la Promotion du Médicament - Responsable Sell-Out H/F (Poste à distance),https://www.arbeitnow.fr/jobs/companies/repsco-recrutement/remote-attache-a-la-promotion-du-medicament-responsable-sell-out-h-f-lille-391729
+2026-12-03,new_job,job,6b440531f552,Nebius,Senior Software Engineer (Agentic Search) – Web Rendering (Chromium) (Zurich),https://www.arbeitnow.ch/jobs/companies/nebius/senior-software-engineer-agentic-search-web-rendering-chromium-zurich-84917
+2026-12-03,job_reopened,job,40592c4d48dc,Nebius,"Senior Applied Scientist, Efficient LLM Inference & Model Optimization reappeared",https://www.arbeitnow.ch/jobs/companies/nebius/senior-applied-scientist-efficient-llm-inference-model-optimization-zurich-132228
+2026-12-03,new_job,job,95ba87d96b76,Onestream,"Account Director, Switzerland (Remote worldwide)",https://www.arbeitnow.ch/jobs/companies/onestream/account-director-switzerland-464665
+2026-12-03,new_job,job,d2f27dc6d1db,PrivaSphere AG,Software Engineer (Java/Angular/Kubernetes) (Zürich),https://www.arbeitnow.ch/jobs/companies/privasphere-ag/software-engineer-java-angular-kubernetes-zurich-152210
+2026-12-03,new_job,job,b4aa68c99540,Kayak,Data Scientist (Zurich Office),https://www.arbeitnow.ch/jobs/companies/kayak/data-scientist-zurich-444246
+2026-12-03,new_job,job,ec74f242fda9,Wavestone Germany AG,Senior Scrum Master (m/w/d) - IAM / BizDevOps Plattformteam (Ref.Nr.: 48465) (Bern),https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-scrum-master-iam-bizdevops-plattformteam-refnr-48465-bern-339119
+2026-12-03,new_job,job,33b5f1b101de,BLP Digital AG,Event Marketing Manager (Zurich),https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/event-marketing-manager-zurich-424043
+2026-12-03,new_job,job,c58cafa37de2,Nebius,Senior Software Engineer (Agentic Search) – Web Rendering (Chromium) (Remote worldwide),https://www.arbeitnow.nl/jobs/companies/nebius/senior-software-engineer-agentic-search-web-rendering-chromium-298022
+2026-12-03,new_job,job,799bd32805f5,Algolia,Enterprise Account Executive (Remote worldwide),https://www.arbeitnow.nl/jobs/companies/algolia/enterprise-account-executive-410645
+2026-12-03,new_job,job,e4eefd525e67,Tellent,Principal Product Security Engineer (Remote job),https://www.arbeitnow.nl/jobs/companies/tellent/remote-principal-product-security-engineer-amsterdam-451972
+2026-12-03,new_job,job,31e241d2b7fc,Spirit Omega Inc.,Cyber Support Analyst (Remote worldwide),https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429
+2026-12-03,new_job,job,8f21c47e3b44,Coefficient Giving,Senior Associate People Team (Remote worldwide),https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428
+2026-12-03,new_job,job,0e2e966f8fa0,Keeper Security,"MSP Account Executive (SMB), ANZ (Oceania)",https://remoteOK.com/remote-jobs/remote-msp-account-executive-smb-anz-keeper-security-1138426
+2026-12-03,new_job,job,77abac097492,EULER,Support Engineer (Worldwide),https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415
+2026-12-03,new_job,job,3ff7cd114ad4,SGS,"Senior Auditor, Certification Audit Forestry (US Only)",https://remoteOK.com/remote-jobs/remote-senior-auditor-certification-audit-forestry-sgs-1138410
+2026-12-03,new_job,job,fa1083a5040b,Quinto,Market Specialist (Remote worldwide),https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383
+2026-12-03,new_job,job,ad2d34b64e30,TRM Labs,Compliance Engineer (US Only),https://remoteOK.com/remote-jobs/remote-compliance-engineer-trm-labs-1138380
+2026-12-03,new_job,job,03d79b28e9e2,Luxury Presence,"Staff Product Engineer, Client Marketing - US (Remote) (US Only)",https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379
+2026-12-03,new_job,job,d1d8dca05559,Protective Life,Underwriting Consultant (US Only),https://remoteOK.com/remote-jobs/remote-underwriting-consultant-protective-life-1138372
+2026-12-03,new_job,job,6684b91a8f5a,Protective Life,Senior Underwriting Consultant (US Only),https://remoteOK.com/remote-jobs/remote-senior-underwriting-consultant-protective-life-1138371
+2026-12-03,job_closed,job,1e8d9367dfce,Distribusion Technologies,"Senior Product Engineer, IMS (all genders) no longer listed",https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908
+2026-12-03,job_closed,job,30009d9961aa,gympass,Client Success Senior Manager (m/f/d) no longer listed,https://www.arbeitnow.com/jobs/companies/gympass/client-success-senior-manager-452578
+2026-12-03,job_closed,job,17753acd35b8,autoscout24,Senior Software Engineer (m/f/d) no longer listed,https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-409968
+2026-12-03,job_closed,job,f5ecc796eecb,autoscout24,"Lead Product Manager, AI (m/f/d) no longer listed",https://www.arbeitnow.com/jobs/companies/autoscout24/lead-product-manager-ai-110183
+2026-12-03,job_closed,job,b2b2e3abeda7,mongodb,Senior Solutions Architect no longer listed,https://www.arbeitnow.com/jobs/companies/mongodb/senior-solutions-architect-46499
+2026-12-03,job_closed,job,88e9465346f8,Focused,Principal Control Systems Engineer (f/m/d) no longer listed,https://www.arbeitnow.com/jobs/companies/focused/principal-control-systems-engineer-darmstadt-240098
+2026-12-03,job_closed,job,910a8f37e00a,Luminovo GmbH,Solutions Engineer: ERP Integrations Expert (d/f/m) no longer listed,https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931
+2026-12-03,job_closed,job,a2a360121400,Rubrik,"Account Executive, Product Sales Specialist (SAAS) - DACH no longer listed",https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-product-sales-specialist-saas-dach-497523
+2026-12-03,job_closed,job,5eab8c2b8866,Aquablu B.V,Market Lead DACH / Senior Account Executive no longer listed,https://www.arbeitnow.com/jobs/companies/aquablu-bv/remote-market-lead-dach-senior-account-executive-frankfurt-139266
+2026-12-03,job_closed,job,a06746b3b060,Makersite GmbH,Enterprise Account Executive - FR/BNL/SE (m/f/x) no longer listed,https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-381716
+2026-12-03,job_closed,job,d23d26bab365,Makersite GmbH,Enterprise Account Executive - UKI/Nordics (m/f/x) no longer listed,https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-232661
+2026-12-03,job_closed,job,16954b26d0b5,Go For Climate e.V.,"Ehrenamtliche/r Mitarbeiter:innen Projektmanagement Städtepartnerschaften (m/w/d) für ""Live Peace"" no longer listed",https://www.arbeitnow.com/jobs/companies/go-for-climate-ev/ehrenamtliche-r-mitarbeiterinnen-projektmanagement-stadtepartnerschaften-fur-live-peace-beckingen-318471
+2026-12-03,job_closed,job,a4e526558e23,gitlab,"Senior Backend Engineer, Core DevOps no longer listed",https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-core-devops-434401
+2026-12-03,job_closed,job,7c91b8c46a60,gitlab,"Demo Architect, EMEA no longer listed",https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-demo-architect-emea-321592
+2026-12-03,job_closed,job,94053f2daa51,gitlab,"Data Scientist, Enterprise Analytics no longer listed",https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-data-scientist-enterprise-analytics-492606
+2026-12-03,job_closed,job,7e10058fd34a,tide,Senior Treasury Analyst no longer listed,https://www.arbeitnow.co.uk/jobs/companies/tide/senior-treasury-analyst-217841
+2026-12-03,job_closed,job,025b5f8f462e,tide,Senior Paid Social Manager no longer listed,https://www.arbeitnow.co.uk/jobs/companies/tide/senior-paid-social-manager-252444
+2026-12-03,job_closed,job,6f0fb0d9df71,tide,Engineering Manager - Payroll no longer listed,https://www.arbeitnow.co.uk/jobs/companies/tide/engineering-manager-payroll-7274
+2026-12-03,job_closed,job,a3d3275e9b22,RevenueCat,Senior Application Security Engineer no longer listed,https://www.arbeitnow.co.uk/jobs/companies/revenuecat/senior-application-security-engineer-emea-218263
+2026-12-03,job_closed,job,e9f9e44889d0,Precisionmedicinegroup,Clinical Research Associate II/ Senior Clinical Research Associate no longer listed,https://www.arbeitnow.fr/jobs/companies/precisionmedicinegroup/remote-clinical-research-associate-ii-senior-clinical-research-associate-369028
+2026-12-03,job_closed,job,570a608a5f73,DeepHealth,"Software Engineer, Clinical AI Devices no longer listed",https://www.arbeitnow.fr/jobs/companies/deephealth/remote-software-engineer-clinical-ai-devices-paris-414322
+2026-12-03,job_closed,job,fb03b37c4522,QuBit Consulting & Solutions AG,Senior AI Engineer Kunden-Service no longer listed,https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704
+2026-12-03,job_closed,job,4c96f094fc9d,Proton,Senior Product Engineer (Full-Stack) no longer listed,https://www.arbeitnow.ch/jobs/companies/proton/senior-product-engineer-full-stack-geneva-373717
+2026-12-03,job_closed,job,df6834c9d368,Proton,Senior Mobile Product Engineer no longer listed,https://www.arbeitnow.ch/jobs/companies/proton/senior-mobile-product-engineer-geneva-484408
+2026-12-03,job_closed,job,56fe945c2c1d,QuBit Consulting & Solutions AG,Senior AI Engineer (Java / Spring Boot / Kafka) no longer listed,https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031
+2026-12-03,job_closed,job,6a840ebf24d6,Eh Energy,Product Safety & Certification Engineer no longer listed,https://www.arbeitnow.ch/jobs/companies/eh-energy/product-safety-certification-engineer-nyon-13223
+2026-12-03,job_closed,job,fb52276d9cc2,Eh Energy,"Regulatory & Certification Engineer, Hydrogen Energy no longer listed",https://www.arbeitnow.ch/jobs/companies/eh-energy/regulatory-certification-engineer-hydrogen-energy-nyon-192408
+2026-12-03,job_closed,job,af5687871f39,Eh Energy,"Product Certification Engineer, Fuel Cell Systems no longer listed",https://www.arbeitnow.ch/jobs/companies/eh-energy/product-certification-engineer-fuel-cell-systems-nyon-463209
+2026-12-03,job_closed,job,9b92c097f958,Gravis Robotics,Data Engineer Intern no longer listed,https://www.arbeitnow.ch/jobs/companies/gravis-robotics/data-engineer-intern-zurich-496199
+2026-12-03,job_closed,job,2513845fbc1e,SwissBorg,Accounts Payable Intern no longer listed,https://www.arbeitnow.ch/jobs/companies/swissborg/remote-accounts-payable-intern-268421
+2026-12-03,job_closed,job,9995ebb44db8,Artefactjobs,AI Architect no longer listed,https://www.arbeitnow.ch/jobs/companies/artefactjobs/ai-architect-zurich-258754
+2026-12-03,job_closed,job,5c4de6b25211,cross-ING AG,Senior Systems & Network Engineer (80–100%) no longer listed,https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/senior-systems-network-engineer-80-100-villigen-133545
+2026-12-03,job_closed,job,5de8955d0e7b,cross-ING AG,Senior OT / SCADA & Automation Engineer (80–100%) no longer listed,https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/senior-ot-scada-automation-engineer-80-100-villigen-486352
+2026-12-03,job_closed,job,d54df73fbee2,Artefact,AI Architect no longer listed,https://www.arbeitnow.ch/jobs/companies/artefact/ai-architect-zurich-231457
+2026-12-03,job_closed,job,cc20be192a0c,Axelera AI,(Senior) Logistics Lead - 3PL Management no longer listed,https://www.arbeitnow.nl/jobs/companies/axelera-ai/senior-logistics-lead-3pl-management-eindhoven-169286
+2026-12-03,job_closed,job,40d95d0d7986,mozilla,Senior Security GRC Engineer no longer listed,https://www.arbeitnow.nl/jobs/companies/mozilla/senior-security-grc-engineer-293046
+2026-12-03,job_closed,job,2c096e8ffc71,zscaler,"Staff DevOps Engineer, AI Security no longer listed",https://www.arbeitnow.nl/jobs/companies/zscaler/staff-devops-engineer-ai-security-105468
+2026-12-03,job_closed,job,5b3bcebeb52f,The Global Talent Co.,Social Media & Community Manager no longer listed,https://remoteOK.com/remote-jobs/remote-social-media-community-manager-the-global-talent-co-1138206
+2026-12-03,job_closed,job,0eb992d0a054,Welo Data,Brazilian Subject Matter Expert in Home & Garden no longer listed,https://remoteOK.com/remote-jobs/remote-brazilian-subject-matter-expert-in-home-garden-welo-data-1138161
+2026-12-03,job_closed,job,a7ba9627f137,Coupa,"Manager, Technical Support no longer listed",https://remoteOK.com/remote-jobs/remote-manager-technical-support-coupa-1138159
+2026-12-03,job_closed,job,83a829e3a4f5,Bounteous,SEO - Manager no longer listed,https://remoteOK.com/remote-jobs/remote-seo-manager-bounteous-1138148
+2026-12-03,job_closed,job,21b5a16a4a7a,agiloft,"Manager, Account Managment no longer listed",https://remoteOK.com/remote-jobs/remote-manager-account-managment-agiloft-1138147
+2026-12-03,new_company,company,c_8c98eafd52,Powerprozesse,new in tech_ecommerce,https://www.arbeitnow.com/jobs/companies/powerprozesse/systemadministrator-100-remote-deutsch-fliessend-worms-450824
+2026-12-03,new_company,company,c_6ed62ea3af,Artemis,new in tech_ecommerce,https://www.arbeitnow.com/jobs/companies/artemis/remote-security-research-engineer-17910
+2026-12-03,new_company,company,c_13f7ac3473,Pure Werte,new in other,https://www.arbeitnow.com/jobs/companies/pure-werte/finanzberater-mit-branchenerfahrung-heidelberg-216323
+2026-12-03,new_company,company,c_4e490aafc0,constructorknowledg,new in education,https://www.arbeitnow.com/jobs/companies/constructorknowledg/chief-marketing-officer-cmo-356162
+2026-12-03,new_company,company,c_1ff933702a,beyondtrust,new in tech_ecommerce,https://www.arbeitnow.co.uk/jobs/companies/beyondtrust/sr-software-engineer-381336
+2026-12-03,new_company,company,c_ea227ff80c,Fieldguide,new in professional_services,https://www.arbeitnow.co.uk/jobs/companies/fieldguide/remote-director-financial-audit-emea-54692
+2026-12-03,new_company,company,c_2b52acbfd7,Pmmalliance,new in tech_ecommerce,https://www.arbeitnow.co.uk/jobs/companies/pmmalliance/marketing-coordinator-dalston-409001
+2026-12-03,new_company,company,c_368e0ddb6e,chargepoint,new in other,https://www.arbeitnow.fr/jobs/companies/chargepoint/lead-product-manager-fleet-vertical-europe-114212
+2026-12-03,new_company,company,c_ba8b8160ed,REPSCO RECRUTEMENT,new in other,https://www.arbeitnow.fr/jobs/companies/repsco-recrutement/remote-ingenieur-commercial-diabete-h-f-paris-66747
+2026-12-03,new_company,company,c_3814583283,PrivaSphere AG,new in tech_ecommerce,https://www.arbeitnow.ch/jobs/companies/privasphere-ag/software-engineer-java-angular-kubernetes-zurich-152210
+2026-12-03,new_company,company,c_8779b41d1f,Kayak,new in other,https://www.arbeitnow.ch/jobs/companies/kayak/data-scientist-zurich-444246
+2026-12-03,new_company,company,c_b433bfa908,Tellent,new in tech_ecommerce,https://www.arbeitnow.nl/jobs/companies/tellent/remote-principal-product-security-engineer-amsterdam-451972
+2026-12-03,new_company,company,c_8d881e4ec1,Spirit Omega Inc.,new in tech_ecommerce,https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429
+2026-12-03,new_company,company,c_92a2a81ee3,Coefficient Giving,new in tech_ecommerce,https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428
+2026-12-03,new_company,company,c_6ae48e8963,Keeper Security,new in tech_ecommerce,https://remoteOK.com/remote-jobs/remote-msp-account-executive-smb-anz-keeper-security-1138426
+2026-12-03,new_company,company,c_818d28506f,EULER,new in other,https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415
+2026-12-03,new_company,company,c_ea2301d8bc,Quinto,new in tech_ecommerce,https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383
+2026-12-03,new_company,company,c_e7caed8808,Luxury Presence,new in construction,https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379
