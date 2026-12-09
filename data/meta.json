@@ -1,38 +1,38 @@
 {
-  "last_refreshed_utc": "2026-12-08T13:18:40+00:00",
-  "run_date": "2026-12-08",
-  "started_utc": "2026-12-08T13:14:51+00:00",
+  "last_refreshed_utc": "2026-12-09T14:54:55+00:00",
+  "run_date": "2026-12-09",
+  "started_utc": "2026-12-09T14:52:02+00:00",
   "ok": true,
   "failed_steps": [],
   "steps": {
     "engine1_jobs": {
       "status": "ok",
-      "seconds": 217.8,
+      "seconds": 164.5,
       "summary": {
-        "open": 170,
-        "closed": 1667,
-        "changes": 78,
+        "open": 176,
+        "closed": 1708,
+        "changes": 92,
         "manual": 18,
         "baseline": false,
         "dropped": {
-          "ok": 77,
-          "global_source_region_restricted": 51,
-          "global_source_requires_remote": 287
+          "ok": 83,
+          "global_source_region_restricted": 53,
+          "global_source_requires_remote": 277
         }
       }
     },
     "engine2_companies": {
       "status": "ok",
-      "seconds": 0.1,
+      "seconds": 0.2,
       "summary": {
-        "companies": 897,
-        "created": 9,
+        "companies": 909,
+        "created": 12,
         "agencies": 4,
-        "review": 884,
+        "review": 896,
         "baseline": false,
         "skipped_unnamed": 0,
         "icp": {
-          "unknown_size": 895,
+          "unknown_size": 907,
           "excluded_ngo": 2
         }
       }
@@ -47,7 +47,7 @@
     },
     "engine4_signals": {
       "status": "ok",
-      "seconds": 11.0,
+      "seconds": 7.9,
       "summary": {
         "signals": 7,
         "live": 7,
@@ -63,15 +63,15 @@
     },
     "scoring": {
       "status": "ok",
-      "seconds": 0.0,
+      "seconds": 0.1,
       "summary": {
-        "leads": 176,
+        "leads": 182,
         "temperatures": {
-          "Warm": 76,
-          "Cold": 100
+          "Warm": 79,
+          "Cold": 103
         },
         "by_type": {
-          "job_lead": 169,
+          "job_lead": 175,
           "signal_lead": 7
         },
         "excluded": {
