@@ -4482,3 +4482,120 @@ date,change_type,entity_type,entity_id,company,summary,source_url
 2026-12-09,new_company,company,c_9e668ce607,Esendex,new in other,https://remoteOK.com/remote-jobs/remote-customer-success-manager-esendex-1138725
 2026-12-09,new_company,company,c_21a57a3d9f,NECSWS,new in tech_ecommerce,https://remoteOK.com/remote-jobs/remote-early-years-product-specialist-necsws-1138718
 2026-12-09,new_company,company,c_14aa10e71b,Clarium,new in logistics,https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717
+2026-12-10,new_job,job,0a9545ab82e3,Commvault,Enterprise Account Executive (Germany South) (Remote worldwide),https://www.arbeitnow.com/jobs/companies/commvault/enterprise-account-executive-germany-south-219007
+2026-12-10,new_job,job,7d47b8090254,Auto1Group,Head of AEO & SEO (f/m/x) (Remote worldwide),https://www.arbeitnow.com/jobs/companies/auto1group/head-of-aeo-seo-423176
+2026-12-10,new_job,job,88551f4daae9,Engagedmd,"Marketing Manager, Fertility (Remote)",https://www.arbeitnow.com/jobs/companies/engagedmd/remote-marketing-manager-fertility-27265
+2026-12-10,new_job,job,9f471fa6656a,PluginEnergy GmbH,Werkstudent Customer Support Erneuerbare Energien (m/w/d) (Glatten),https://www.arbeitnow.com/jobs/companies/pluginenergy-gmbh/werkstudent-customer-support-erneuerbare-energien-glatten-284167
+2026-12-10,new_job,job,8f44f2425428,virtual7 GmbH,Solution Architect mit AWS Cloud m/w/d (Homeoffice),https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-solution-architect-mit-aws-cloud-mainz-490885
+2026-12-10,new_job,job,fa1a97be124c,Coursera,German speaking Account Director (Public Sector) (Remote worldwide),https://www.arbeitnow.co.uk/jobs/companies/coursera/german-speaking-account-director-public-sector-151692
+2026-12-10,new_job,job,231e5ce94de6,Coursera,Account Director (Public Sector)-SEECA (Remote worldwide),https://www.arbeitnow.co.uk/jobs/companies/coursera/account-director-public-sector-seeca-39272
+2026-12-10,new_job,job,b7999bc27983,Coursera,Account Director (Public Sector) (Remote worldwide),https://www.arbeitnow.co.uk/jobs/companies/coursera/account-director-public-sector-326626
+2026-12-10,new_job,job,4e493212226d,tide,"Staff Software Engineer, AI Foundations (Remote worldwide)",https://www.arbeitnow.co.uk/jobs/companies/tide/staff-software-engineer-ai-foundations-442243
+2026-12-10,new_job,job,2a893b0add74,tide,"Senior Staff Software Engineer, Agentic Platform (Remote worldwide)",https://www.arbeitnow.co.uk/jobs/companies/tide/senior-staff-software-engineer-agentic-platform-294239
+2026-12-10,new_job,job,c6e07147b798,tide,"Senior Manager, Fraud Analytics, OM, UK/EU (Remote worldwide)",https://www.arbeitnow.co.uk/jobs/companies/tide/senior-manager-fraud-analytics-om-uk-eu-284651
+2026-12-10,new_job,job,7e56efe858bb,Nebius,Data Centre Site Manager (Remote worldwide),https://www.arbeitnow.fr/jobs/companies/nebius/data-centre-site-manager-484877
+2026-12-10,new_job,job,8907b1c92464,gympass,SMB Sales Junior Account Executive (Remote worldwide),https://www.arbeitnow.fr/jobs/companies/gympass/smb-sales-junior-account-executive-49032
+2026-12-10,new_job,job,150b15bff86b,Wavestone Germany AG,Senior ICT-System-Spezialist (m/w/d) - Genesys Engage Betrieb & OPS (Ref.Nr.: 48546) (Zürich),https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-ict-system-spezialist-genesys-engage-betrieb-ops-refnr-48546-zurich-285455
+2026-12-10,new_job,job,a44f48393cc1,Nebius,"Staff Machine Learning Engineer, LLM Inference Optimization (Zurich)",https://www.arbeitnow.ch/jobs/companies/nebius/staff-machine-learning-engineer-llm-inference-optimization-zurich-106380
+2026-12-10,new_job,job,9e0495c9693f,Nebius,Site Reliability Engineer SRE - Agentic Search (Zurich),https://www.arbeitnow.ch/jobs/companies/nebius/site-reliability-engineer-sre-agentic-search-zurich-400041
+2026-12-10,new_job,job,65b55807c833,Nurse,"Dipl. Pflegefachperson HF/FH als Pflege-Recruiter 100% (AI-Recruiting Startup, remote möglich) (Zürich)",https://www.arbeitnow.ch/jobs/companies/nurse/dipl-pflegefachperson-hf-fh-als-pflege-recruiter-100-ai-recruiting-startup-remote-moglich-zurich-371470
+2026-12-10,new_job,job,2c352d5e8c76,Nurse,Pflege-Recruiter 100% (AI-Recruiting Startup) (Zürich),https://www.arbeitnow.ch/jobs/companies/nurse/pflege-recruiter-100-ai-recruiting-startup-zurich-407111
+2026-12-10,new_job,job,979367171d53,Wavestone Germany AG,Professional Delivery Manager / Product Owner (m/w/d) (Ref.Nr.: 48529) (Bern),https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/professional-delivery-manager-product-owner-refnr-48529-bern-443432
+2026-12-10,job_reopened,job,04309e1621ae,HomeOfficeClub.ch,Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in reappeared,https://www.arbeitnow.ch/jobs/companies/homeofficeclubch/remote-job-homeoffice-job-als-social-media-und-promo-mitarbeiter-in-zurich-95003
+2026-12-10,new_job,job,56c027b31186,Wingtra 2,Product Marketing Manager (Zürich),https://www.arbeitnow.ch/jobs/companies/wingtra-2/product-marketing-manager-zurich-87679
+2026-12-10,new_job,job,b3121ad70e47,Anaplan,"Enterprise Account Executive, Switzerland (Zurich)",https://www.arbeitnow.ch/jobs/companies/anaplan/enterprise-account-executive-switzerland-zurich-465858
+2026-12-10,new_job,job,94e00107de30,PureGym AG,"Chief Accountant (Zurich, Zürich, Schweiz)",https://www.arbeitnow.ch/jobs/companies/puregym-ag/chief-accountant-zurich-432001
+2026-12-10,new_job,job,06d586e9cef7,Revloncorporate,"Director, Travel Retail (Remote worldwide)",https://www.arbeitnow.ch/jobs/companies/revloncorporate/director-travel-retail-303797
+2026-12-10,new_job,job,1718d410f49d,Revloncorporate,Brand Manager Marketing TR (Remote worldwide),https://www.arbeitnow.ch/jobs/companies/revloncorporate/brand-manager-marketing-tr-487985
+2026-12-10,new_job,job,1aafaa34f15a,Tenableinc,Channel Account Manager (Remote worldwide),https://www.arbeitnow.ch/jobs/companies/tenableinc/channel-account-manager-208381
+2026-12-10,new_job,job,e6135548a742,Sitimecorporation,Principal Systems Metrology Hardware Engineer |10068 (Remote worldwide),https://www.arbeitnow.nl/jobs/companies/sitimecorporation/principal-systems-metrology-hardware-engineer-10068-61704
+2026-12-10,new_job,job,faa84ed90428,commercetools,Senior Named Account Executive (Remote worldwide),https://www.arbeitnow.nl/jobs/companies/commercetools/senior-named-account-executive-224964
+2026-12-10,new_job,job,0f505328a41f,Robin Radar,Service Engineer (Radar Systems) (Delft),https://www.arbeitnow.nl/jobs/companies/robin-radar/service-engineer-radar-systems-the-hague-186781
+2026-12-10,new_job,job,22904e18270d,INDG,CG Art Director (AI-Driven) (Remote job),https://www.arbeitnow.nl/jobs/companies/indg/remote-cg-art-director-ai-driven-amsterdam-221694
+2026-12-10,new_job,job,e0d385999c71,Skydio,Field Marketing Associate (Remote worldwide),https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817
+2026-12-10,new_job,job,82b4fdf37049,Expansion International,Burmese speaking Interpreter (Remote worldwide),https://remoteOK.com/remote-jobs/remote-burmese-speaking-interpreter-expansion-international-1138816
+2026-12-10,new_job,job,a8c9983a0716,EVERSANA,Program Specialist II (US Only),https://remoteOK.com/remote-jobs/remote-program-specialist-ii-eversana-1138814
+2026-12-10,new_job,job,adadde64955c,NECSWS,Mid Lever User Researcher - 12 week contract (UK Only),https://remoteOK.com/remote-jobs/remote-mid-lever-user-researcher-12-week-contract-necsws-1138813
+2026-12-10,new_job,job,e35a808de359,Tether Operations Limited,AI Research Engineer (Multi-Modal Agents) (UK Only),https://remoteOK.com/remote-jobs/remote-ai-research-engineer-multi-modal-agents-tether-operations-limited-1138810
+2026-12-10,new_job,job,9b1f785eb887,SGS,Technical Assistant - Food Advisory (UK Only),https://remoteOK.com/remote-jobs/remote-technical-assistant-food-advisory-sgs-1138808
+2026-12-10,new_job,job,56b016b8f106,Coconut,ðï¸Affiliate Manager Sales Manager Job Code 179582160868857 (Remote worldwide),https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807
+2026-12-10,new_job,job,8200c60854f9,Valsoft Corporation,Payroll Compliance Coordinator (US Only),https://remoteOK.com/remote-jobs/remote-payroll-compliance-coordinator-valsoft-corporation-1138805
+2026-12-10,new_job,job,0574753cfbff,Veriforce,Solution Data Architect (UK Only),https://remoteOK.com/remote-jobs/remote-solution-data-architect-veriforce-1138801
+2026-12-10,new_job,job,a8630e278aad,Salesloft,Principal Revenue Enablement Manager (US Only),https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794
+2026-12-10,new_job,job,e2254e2d8233,Loadsmart,"Marketing Demand Generation Manager, UK/Poland (UK Only)",https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-uk-poland-loadsmart-1138793
+2026-12-10,new_job,job,d987cef1eec7,Deblock,Partnerships Manager (Remote worldwide),https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786
+2026-12-10,new_job,job,21f9a5773db3,Noventra Group Europe,Paid Media Specialist (Remote worldwide),https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780
+2026-12-10,new_job,job,08f41cd99d16,DeepHealth,Senior Sales Analyst (US Only),https://remoteOK.com/remote-jobs/remote-senior-sales-analyst-deephealth-1138778
+2026-12-10,new_job,job,f6e980b0181a,BAD Marketing,"Account Manager, Local Lead Generation (US Only)",https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775
+2026-12-10,new_job,job,c1e5b9b12ab6,Duolingo,Telugu Localization Translator (Localization) (Worldwide),https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774
+2026-12-10,new_job,job,bd8faab6537c,Ro,"Associate Director of Clinical Product Strategy (New York, NY or Remote)",https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772
+2026-12-10,new_job,job,24f517de982b,HILLSIDE ASSETS LIMITED,Entry Level Market Specialist ( Full Training Provide (Remote worldwide),https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770
+2026-12-10,job_closed,job,7b6083770726,Elastic,Senior Regional Services Partner - EMEA Central no longer listed,https://www.arbeitnow.com/jobs/companies/elastic/senior-regional-services-partner-emea-central-223893
+2026-12-10,job_closed,job,31a1e49e1011,Global Side Gmbh,Projektleitung Versicherungs-Software (all Genders) no longer listed,https://www.arbeitnow.com/jobs/companies/global-side-gmbh/projektleitung-versicherungs-software-all-genders-munchen-199932
+2026-12-10,job_closed,job,89ae5e817ed5,Manygroup,Senior People Advisor no longer listed,https://www.arbeitnow.co.uk/jobs/companies/manygroup/senior-people-advisor-269649
+2026-12-10,job_closed,job,09eab8dbb1de,Manygroup,Platform Engineer no longer listed,https://www.arbeitnow.co.uk/jobs/companies/manygroup/platform-engineer-273864
+2026-12-10,job_closed,job,ba40068579d1,Bitwarden,"Principal Implementation Engineer, Customer Support no longer listed",https://www.arbeitnow.co.uk/jobs/companies/bitwarden/remote-principal-implementation-engineer-customer-support-361433
+2026-12-10,job_closed,job,51aa63c9d60a,Form3,Product Manager - UK Emerging Payments no longer listed,https://www.arbeitnow.co.uk/jobs/companies/form3/product-manager-uk-emerging-payments-234075
+2026-12-10,job_closed,job,7f1e9a03b87a,Jobgether,"Associate Director, Clinical Supply Chain no longer listed",https://www.arbeitnow.co.uk/jobs/companies/jobgether/associate-director-clinical-supply-chain-uk-165494
+2026-12-10,job_closed,job,c286e9f2d5cb,Samsara,Staff Engineer - Telematics no longer listed,https://www.arbeitnow.co.uk/jobs/companies/samsara/staff-engineer-telematics-190476
+2026-12-10,job_closed,job,2ec6c957be9f,nearform,Tech Lead no longer listed,https://www.arbeitnow.co.uk/jobs/companies/nearform/tech-lead-423041
+2026-12-10,job_closed,job,fb875ff9a1f4,Constructor,Senior Machine Learning Engineer: ML Recall / Search Quality no longer listed,https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-senior-machine-learning-engineer-ml-recall-search-quality-66319
+2026-12-10,job_closed,job,635e41bf9240,Referralsuseonly,Senior Account Executive - Public Sector no longer listed,https://www.arbeitnow.co.uk/jobs/companies/referralsuseonly/senior-account-executive-public-sector-341758
+2026-12-10,job_closed,job,ba998d2e64fd,Referralsuseonly,Public Sector Partner Manager no longer listed,https://www.arbeitnow.co.uk/jobs/companies/referralsuseonly/public-sector-partner-manager-231408
+2026-12-10,job_closed,job,ddd207df2298,gitlab,Regional Sales Director - France no longer listed,https://www.arbeitnow.fr/jobs/companies/gitlab/remote-regional-sales-director-france-328837
+2026-12-10,job_closed,job,03d2fa85ce2e,Auto1Group,Chef d'équipe Technicien Chiffrage Expertise Automobile (H/F) no longer listed,https://www.arbeitnow.fr/jobs/companies/auto1group/chef-dequipe-technicien-chiffrage-expertise-automobile-h-f-156262
+2026-12-10,job_closed,job,f0f75bdb83b2,Auto1Group,Chef d'équipe contrôle expertise automobile (H/F) no longer listed,https://www.arbeitnow.fr/jobs/companies/auto1group/chef-dequipe-controle-expertise-automobile-h-f-474382
+2026-12-10,job_closed,job,8c4f6debbdf0,Auto1Group,Account Manager Automobile (H/F) no longer listed,https://www.arbeitnow.fr/jobs/companies/auto1group/account-manager-automobile-h-f-234086
+2026-12-10,job_closed,job,9b352b198270,Kimchi,Senior ML Engineer | Kimchi (Inference Stack Optimization) no longer listed,https://www.arbeitnow.fr/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-156825
+2026-12-10,job_closed,job,e2e3b31ca074,Eva Travel,"Responsable des vues · ET Créations (vidéo, IA et UGC) no longer listed",https://www.arbeitnow.fr/jobs/companies/eva-travel/responsable-des-vues-et-creations-video-ia-et-ugc-bordeaux-353812
+2026-12-10,job_closed,job,7cb199686273,Referralsuseonly,Senior Solutions Architect no longer listed,https://www.arbeitnow.ch/jobs/companies/referralsuseonly/senior-solutions-architect-60899
+2026-12-10,job_closed,job,0636e234de93,Nebius,Staff Software Engineer (Agentic Search) - Runtime no longer listed,https://www.arbeitnow.ch/jobs/companies/nebius/staff-software-engineer-agentic-search-runtime-zurich-392953
+2026-12-10,job_closed,job,ce3337c38832,Nebius,Staff Software Engineer (Agentic Search) - Crawler no longer listed,https://www.arbeitnow.ch/jobs/companies/nebius/staff-software-engineer-agentic-search-crawler-zurich-369908
+2026-12-10,job_closed,job,2b2dd2734bc3,Nebius,Staff Applied AI Researcher (Agentic Search) no longer listed,https://www.arbeitnow.ch/jobs/companies/nebius/staff-applied-ai-researcher-agentic-search-zurich-325757
+2026-12-10,job_closed,job,840a13851927,Nebius,Senior Software Engineer (Agentic Search) - Web Access Engineer no longer listed,https://www.arbeitnow.ch/jobs/companies/nebius/senior-software-engineer-agentic-search-web-access-engineer-zurich-56962
+2026-12-10,job_closed,job,2f32c959805c,Nebius,Senior ML Engineer (Agentic Search) no longer listed,https://www.arbeitnow.ch/jobs/companies/nebius/senior-ml-engineer-agentic-search-zurich-360348
+2026-12-10,job_closed,job,e27c06345ff1,Artefactjobs,AI Applied Engineer no longer listed,https://www.arbeitnow.ch/jobs/companies/artefactjobs/ai-applied-engineer-lausanne-vaud-459681
+2026-12-10,job_closed,job,8a5c1f5925a1,Revloncorporate,Senior Financial Analyst no longer listed,https://www.arbeitnow.ch/jobs/companies/revloncorporate/senior-financial-analyst-229685
+2026-12-10,job_closed,job,df997bac6486,Elastic,Senior Solutions Architect no longer listed,https://www.arbeitnow.ch/jobs/companies/elastic/senior-solutions-architect-237847
+2026-12-10,job_closed,job,1232718078f4,Canonical_Managed_Posts,Senior Recruitment Analyst no longer listed,https://www.arbeitnow.ch/jobs/companies/canonical-managed-posts/senior-recruitment-analyst-zurich-318077
+2026-12-10,job_closed,job,3d23cde5a1e2,Canonical_Managed_Posts,Graduate Recruitment Analyst no longer listed,https://www.arbeitnow.ch/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-zurich-98754
+2026-12-10,job_closed,job,a438e8ac5b85,Canonical_Managed_Posts,Director of Talent Analytics no longer listed,https://www.arbeitnow.ch/jobs/companies/canonical-managed-posts/director-of-talent-analytics-zurich-114592
+2026-12-10,job_closed,job,ed410f30f558,Mendix,Frontend Engineer no longer listed,https://www.arbeitnow.nl/jobs/companies/mendix/frontend-engineer-rotterdam-131483
+2026-12-10,job_closed,job,008025a76e2e,mozilla,"Contract Senior Software Engineer, Firefox no longer listed",https://www.arbeitnow.nl/jobs/companies/mozilla/contract-senior-software-engineer-firefox-17177
+2026-12-10,job_closed,job,35e621d0a220,Finom,Senior Payment Operations Process Owner no longer listed,https://www.arbeitnow.nl/jobs/companies/finom/senior-payment-operations-process-owner-184730
+2026-12-10,job_closed,job,3aacdf49fd44,Finom,Engineering Manager no longer listed,https://www.arbeitnow.nl/jobs/companies/finom/engineering-manager-161001
+2026-12-10,job_closed,job,3b4301692d3b,Finom,Data Platform Lead no longer listed,https://www.arbeitnow.nl/jobs/companies/finom/data-platform-lead-481421
+2026-12-10,job_closed,job,1b0c0c8eea7a,Payter B.V.,Full Stack Tech Lead no longer listed,https://www.arbeitnow.nl/jobs/companies/payter-bv/full-stack-tech-lead-rotterdam-396200
+2026-12-10,job_closed,job,f5b4449ffe30,Payter B.V.,Front-end Developer no longer listed,https://www.arbeitnow.nl/jobs/companies/payter-bv/front-end-developer-rotterdam-466543
+2026-12-10,job_closed,job,ef10d724cd57,Payter B.V.,Embedded Software Engineer no longer listed,https://www.arbeitnow.nl/jobs/companies/payter-bv/embedded-software-engineer-rotterdam-398460
+2026-12-10,job_closed,job,b2a23ddda8f8,AECOM,Senior Power Delivery Project Manager no longer listed,https://remoteOK.com/remote-jobs/remote-senior-power-delivery-project-manager-aecom-1138649
+2026-12-10,job_closed,job,db2845d27cb3,Avery Dennison,"Associate Product Manager, Media Solutions no longer listed",https://remoteOK.com/remote-jobs/remote-associate-product-manager-media-solutions-avery-dennison-1138565
+2026-12-10,job_closed,job,9994ddc44313,Avery Dennison,"Product Manager, Media Solutions no longer listed",https://remoteOK.com/remote-jobs/remote-product-manager-media-solutions-avery-dennison-1138563
+2026-12-10,job_closed,job,6fae91896396,Vultr,"Software Engineer, Developer Relations no longer listed",https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556
+2026-12-10,job_closed,job,7ad6e85a5894,ClickHouse,Strategic Account Executive - ANZ no longer listed,https://remoteOK.com/remote-jobs/remote-strategic-account-executive-anz-clickhouse-1138550
+2026-12-10,job_closed,job,14d8a28b8ff4,Healthie,"Staff Engineer, Mobile no longer listed",https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549
+2026-12-10,job_closed,job,decb00d6b244,Oscar Health,Member & Provider Care Specialist no longer listed,https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545
+2026-12-10,job_closed,job,03c7064148aa,Mango Languages,Mango Live - English Language Coach - Contract (Part-time) no longer listed,https://remoteOK.com/remote-jobs/remote-mango-live-english-language-coach-contract-part-time-mango-languages-1138535
+2026-12-10,job_closed,job,d969d3294352,Veeva Systems,Master Class - Business Consultant - Life Sciences Consulting no longer listed,https://remoteOK.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534
+2026-12-10,job_closed,job,8c9cb8f95462,Ramp,Technical Consultant Business Central Mid Market no longer listed,https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530
+2026-12-10,job_closed,job,e679488ac965,Ramp,Technical Consultant S 4HANA Enterprise no longer listed,https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529
+2026-12-10,job_closed,job,32e40a44ad5b,J.S. Held LLC,Senior Civil/Structural Forensic Engineer no longer listed,https://remoteOK.com/remote-jobs/remote-senior-civil-structural-forensic-engineer-j-s-held-llc-1138527
+2026-12-10,job_closed,job,bd900ee285b7,QIMA,"Technical Project Manager, Commercial Integrations no longer listed",https://remoteOK.com/remote-jobs/remote-technical-project-manager-commercial-integrations-qima-1138526
+2026-12-10,job_closed,job,14d325e61950,AECOM,Underground Transmission Engineer - U.S. Remote no longer listed,https://remoteOK.com/remote-jobs/remote-underground-transmission-engineer-u-s-remote-aecom-1138524
+2026-12-10,new_company,company,c_9679136712,PluginEnergy GmbH,new in tech_ecommerce,https://www.arbeitnow.com/jobs/companies/pluginenergy-gmbh/werkstudent-customer-support-erneuerbare-energien-glatten-284167
+2026-12-10,new_company,company,c_0f789ca7bd,Coursera,new in tech_ecommerce,https://www.arbeitnow.co.uk/jobs/companies/coursera/german-speaking-account-director-public-sector-151692
+2026-12-10,new_company,company,c_285f9a003f,Nurse,new in healthcare,https://www.arbeitnow.ch/jobs/companies/nurse/dipl-pflegefachperson-hf-fh-als-pflege-recruiter-100-ai-recruiting-startup-remote-moglich-zurich-371470
+2026-12-10,new_company,company,c_b9fd177615,Sitimecorporation,new in energy,https://www.arbeitnow.nl/jobs/companies/sitimecorporation/principal-systems-metrology-hardware-engineer-10068-61704
+2026-12-10,new_company,company,c_b39fb74763,commercetools,new in other,https://www.arbeitnow.nl/jobs/companies/commercetools/senior-named-account-executive-224964
+2026-12-10,new_company,company,c_b015ecebdf,INDG,new in other,https://www.arbeitnow.nl/jobs/companies/indg/remote-cg-art-director-ai-driven-amsterdam-221694
+2026-12-10,new_company,company,c_25aa7097ef,Skydio,new in tech_ecommerce,https://remoteOK.com/remote-jobs/remote-field-marketing-associate-skydio-1138817
+2026-12-10,new_company,company,c_5c13aed9bd,Expansion International,new in other,https://remoteOK.com/remote-jobs/remote-burmese-speaking-interpreter-expansion-international-1138816
+2026-12-10,new_company,company,c_211c11406c,Coconut,new in tech_ecommerce,https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807
+2026-12-10,new_company,company,c_3be2abd49b,Valsoft Corporation,new in tech_ecommerce,https://remoteOK.com/remote-jobs/remote-payroll-compliance-coordinator-valsoft-corporation-1138805
+2026-12-10,new_company,company,c_7409543975,Veriforce,new in construction,https://remoteOK.com/remote-jobs/remote-solution-data-architect-veriforce-1138801
+2026-12-10,new_company,company,c_54c28dc9a2,Deblock,new in tech_ecommerce,https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786
+2026-12-10,new_company,company,c_a8f1ff291f,Noventra Group Europe,new in retail_fmcg,https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780
+2026-12-10,new_company,company,c_084f3e669e,BAD Marketing,new in tech_ecommerce,https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775
+2026-12-10,new_company,company,c_55f0d44bf9,Duolingo,new in other,https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774
+2026-12-10,new_company,company,c_eed1903a65,Ro,new in tech_ecommerce,https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772
+2026-12-10,new_company,company,c_6a3ff6f3a6,HILLSIDE ASSETS LIMITED,new in tech_ecommerce,https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770
