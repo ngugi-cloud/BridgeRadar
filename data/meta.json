@@ -1,23 +1,23 @@
 {
-  "last_refreshed_utc": "2026-12-10T16:56:20+00:00",
-  "run_date": "2026-12-10",
-  "started_utc": "2026-12-10T16:53:21+00:00",
+  "last_refreshed_utc": "2026-12-11T18:13:54+00:00",
+  "run_date": "2026-12-11",
+  "started_utc": "2026-12-11T18:10:20+00:00",
   "ok": true,
   "failed_steps": [],
   "steps": {
     "engine1_jobs": {
       "status": "ok",
-      "seconds": 175.7,
+      "seconds": 200.4,
       "summary": {
-        "open": 172,
-        "closed": 1759,
-        "changes": 100,
+        "open": 175,
+        "closed": 1798,
+        "changes": 85,
         "manual": 17,
         "baseline": false,
         "dropped": {
           "ok": 86,
-          "global_source_region_restricted": 69,
-          "global_source_requires_remote": 259
+          "global_source_region_restricted": 49,
+          "global_source_requires_remote": 278
         }
       }
     },
@@ -25,14 +25,14 @@
       "status": "ok",
       "seconds": 0.1,
       "summary": {
-        "companies": 926,
-        "created": 17,
+        "companies": 936,
+        "created": 10,
         "agencies": 4,
-        "review": 913,
+        "review": 923,
         "baseline": false,
         "skipped_unnamed": 0,
         "icp": {
-          "unknown_size": 924,
+          "unknown_size": 934,
           "excluded_ngo": 2
         }
       }
@@ -47,7 +47,7 @@
     },
     "engine4_signals": {
       "status": "ok",
-      "seconds": 3.5,
+      "seconds": 14.4,
       "summary": {
         "signals": 7,
         "live": 7,
@@ -55,8 +55,8 @@
         "candidates": 6,
         "baseline": false,
         "dropped": {
-          "no_signal": 85,
-          "unattributed": 9
+          "no_signal": 88,
+          "unattributed": 6
         },
         "sector_modifiers": 0
       }
@@ -65,13 +65,13 @@
       "status": "ok",
       "seconds": 0.0,
       "summary": {
-        "leads": 177,
+        "leads": 180,
         "temperatures": {
-          "Warm": 66,
-          "Cold": 111
+          "Warm": 71,
+          "Cold": 109
         },
         "by_type": {
-          "job_lead": 170,
+          "job_lead": 173,
           "signal_lead": 7
         },
         "excluded": {
