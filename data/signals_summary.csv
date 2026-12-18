@@ -1,5 +1,5 @@
 signal_type,sector,probability,count
-expansion_announced,other,High,1
+expansion_announced,other,High,2
 expansion_announced,other,Medium,1
 funding_raised,other,Medium,1
 leadership_hire,other,Low,1
