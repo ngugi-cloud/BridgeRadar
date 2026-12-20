@@ -1,23 +1,23 @@
 {
-  "last_refreshed_utc": "2026-12-19T08:02:24+00:00",
-  "run_date": "2026-12-19",
-  "started_utc": "2026-12-19T07:57:22+00:00",
+  "last_refreshed_utc": "2026-12-20T08:11:08+00:00",
+  "run_date": "2026-12-20",
+  "started_utc": "2026-12-20T08:07:57+00:00",
   "ok": true,
   "failed_steps": [],
   "steps": {
     "engine1_jobs": {
       "status": "ok",
-      "seconds": 283.9,
+      "seconds": 181.4,
       "summary": {
-        "open": 181,
-        "closed": 2116,
-        "changes": 98,
-        "manual": 18,
+        "open": 178,
+        "closed": 2156,
+        "changes": 83,
+        "manual": 19,
         "baseline": false,
         "dropped": {
-          "global_source_requires_remote": 272,
-          "ok": 86,
-          "global_source_region_restricted": 54
+          "global_source_requires_remote": 261,
+          "ok": 88,
+          "global_source_region_restricted": 63
         }
       }
     },
@@ -25,14 +25,14 @@
       "status": "ok",
       "seconds": 0.1,
       "summary": {
-        "companies": 1023,
-        "created": 14,
+        "companies": 1031,
+        "created": 8,
         "agencies": 4,
-        "review": 1010,
+        "review": 1018,
         "baseline": false,
         "skipped_unnamed": 0,
         "icp": {
-          "unknown_size": 1020,
+          "unknown_size": 1028,
           "excluded_ngo": 3
         }
       }
@@ -47,7 +47,7 @@
     },
     "engine4_signals": {
       "status": "ok",
-      "seconds": 17.0,
+      "seconds": 9.0,
       "summary": {
         "signals": 8,
         "live": 8,
@@ -55,23 +55,23 @@
         "candidates": 6,
         "baseline": false,
         "dropped": {
-          "no_signal": 87,
-          "unattributed": 7
+          "no_signal": 88,
+          "unattributed": 6
         },
         "sector_modifiers": 0
       }
     },
     "scoring": {
       "status": "ok",
-      "seconds": 0.1,
+      "seconds": 0.0,
       "summary": {
-        "leads": 189,
+        "leads": 186,
         "temperatures": {
-          "Warm": 79,
-          "Cold": 110
+          "Warm": 88,
+          "Cold": 98
         },
         "by_type": {
-          "job_lead": 181,
+          "job_lead": 178,
           "signal_lead": 8
         },
         "excluded": {}
