@@ -1,23 +1,23 @@
 {
-  "last_refreshed_utc": "2027-01-01T09:50:56+00:00",
-  "run_date": "2027-01-01",
-  "started_utc": "2027-01-01T09:47:45+00:00",
+  "last_refreshed_utc": "2027-01-02T09:12:26+00:00",
+  "run_date": "2027-01-02",
+  "started_utc": "2027-01-02T09:08:52+00:00",
   "ok": true,
   "failed_steps": [],
   "steps": {
     "engine1_jobs": {
       "status": "ok",
-      "seconds": 166.3,
+      "seconds": 177.6,
       "summary": {
-        "open": 156,
-        "closed": 2543,
-        "changes": 66,
-        "manual": 19,
+        "open": 151,
+        "closed": 2560,
+        "changes": 51,
+        "manual": 23,
         "baseline": false,
         "dropped": {
-          "global_source_requires_remote": 276,
-          "ok": 94,
-          "global_source_region_restricted": 39
+          "global_source_requires_remote": 262,
+          "ok": 95,
+          "global_source_region_restricted": 52
         }
       }
     },
@@ -25,14 +25,14 @@
       "status": "ok",
       "seconds": 0.1,
       "summary": {
-        "companies": 1130,
-        "created": 8,
+        "companies": 1135,
+        "created": 5,
         "agencies": 4,
-        "review": 1117,
+        "review": 1122,
         "baseline": false,
         "skipped_unnamed": 0,
         "icp": {
-          "unknown_size": 1127,
+          "unknown_size": 1132,
           "excluded_ngo": 3
         }
       }
@@ -47,7 +47,7 @@
     },
     "engine4_signals": {
       "status": "ok",
-      "seconds": 24.1,
+      "seconds": 37.0,
       "summary": {
         "signals": 9,
         "live": 9,
@@ -55,8 +55,7 @@
         "candidates": 6,
         "baseline": false,
         "dropped": {
-          "no_signal": 91,
-          "unattributed": 2
+          "no_signal": 64
         },
         "sector_modifiers": 0
       }
@@ -65,13 +64,13 @@
       "status": "ok",
       "seconds": 0.0,
       "summary": {
-        "leads": 165,
+        "leads": 160,
         "temperatures": {
-          "Warm": 51,
-          "Cold": 114
+          "Warm": 54,
+          "Cold": 106
         },
         "by_type": {
-          "job_lead": 156,
+          "job_lead": 151,
           "signal_lead": 9
         },
         "excluded": {}
@@ -83,7 +82,7 @@
   },
   "trimmed_rows": {
     "changes": 0,
-    "scrape_log": 0
+    "scrape_log": 46
   },
   "label": "signal-based prioritization"
 }
